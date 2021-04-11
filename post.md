@@ -27,8 +27,12 @@ limit은 페이징 요청될 때마다 JSON으로 넘겨주자
 
 ## GET /post/write
 ### 글 작성 페이지
+
 * Request Headers
 ```yml
+{
+   "access_token": "..."
+}
 ```
 * Request Body
 ```yml
@@ -42,10 +46,20 @@ limit은 페이징 요청될 때마다 JSON으로 넘겨주자
 ## POST /post/write
 ### 글 작성 데이터 전송
 * Request Headers
+
 ```yml
+{
+   "access_token": "..."
+}
 ```
 * Request Body
 ```yml
+{
+   "category": "..."
+   "title": "..."
+   "content": "..."
+   "template_name": "..."
+}
 ```
 * Response Body
 ```yml
@@ -64,12 +78,21 @@ limit은 페이징 요청될 때마다 JSON으로 넘겨주자
 
 * Request Headers
 ```yml
+{
+   "access_token": "..."
+}
 ```
 * Request Body
 ```yml
 ```
 * Response Body
 ```yml
+{
+   "category": "..."
+   "title": "..."
+   "content": "..."
+   "template_name": "..."
+}
 ```
 * Response Code  
 `200`, `500`
@@ -85,9 +108,18 @@ limit은 페이징 요청될 때마다 JSON으로 넘겨주자
 
 * Request Headers
 ```yml
+{
+   "access_token": "..."
+}
 ```
 * Request Body
 ```yml
+{
+   "category": "..."
+   "title": "..."
+   "content": "..."
+   "template_name": "..."
+}
 ```
 * Response Body
 ```yml
