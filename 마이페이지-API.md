@@ -15,9 +15,6 @@
    "access_token": "..."
 }
 ```
-
-* **Query Params**
-
 | Field | Type | Description | Example | Required |
 | ----- | ---- | ----------- | ------- | -------- |
 | access_token | String | 액세스 토큰 | ... | O |
